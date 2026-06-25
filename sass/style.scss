@@ -1,0 +1,46 @@
+// sass/style.scss
+
+// ================================
+// ABSTRACTS — siempre primero
+// ================================
+@import 'abstracts/variables';
+@import 'abstracts/functions';
+@import 'abstracts/mixins';
+@import 'abstracts/placeholders';
+
+// ================================
+// SETTINGS
+// ================================
+@import 'settings';
+
+// ================================
+// BASE
+// ================================
+@import 'base/reset';
+@import 'base/base';
+@import 'base/animations';
+@import 'base/typography';
+
+// ================================
+// LAYOUT
+// ================================
+@import 'layout/body';
+@import 'layout/container';
+@import 'layout/grid';
+@import 'layout/header';
+@import 'layout/navbar';
+@import 'layout/main';
+@import 'layout/footer';
+@import 'layout/sidebar';
+@import 'layout/forms';
+
+// ================================
+// PAGES
+// ================================
+@import 'pages/home';
+@import 'pages/pages';
+
+// ================================
+// VENDORS
+// ================================
+@import 'vendors/vendors';

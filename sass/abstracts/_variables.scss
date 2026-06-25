@@ -1,0 +1,53 @@
+// sass/abstracts/_variables.scss
+
+// ================================
+// COLORS
+// ================================
+$color-bg-primary:     #1e1e2e;      // fondo oscuro principal
+$color-bg-card:        #2a2a3d;      // fondo tarjetas features
+$color-text-primary:   #ffffff;
+$color-text-muted:     #9e9e9e;      // subtítulo hero
+$color-accent:         #e8365d;      // rosa/rojo — logo, botón, underline nav
+
+// Fondos de las tarjetas de imagen
+$color-card-purple:    #7c3aed;
+$color-card-teal:      #00bcd4;
+$color-card-orange:    #ff6b00;
+$color-card-pink:      #e91e8c;
+$color-card-yellow:    #f5a623;
+
+// ================================
+// TYPOGRAPHY
+// ================================
+$font-primary:         'Inter', sans-serif;
+
+$font-size-base:       16px;
+$font-size-h1:         3.2rem;
+$font-size-nav:        0.95rem;
+$font-size-subtitle:   1rem;
+$font-size-feature:    0.85rem;
+
+$font-weight-bold:     700;
+$font-weight-regular:  400;
+
+// ================================
+// SPACING
+// ================================
+$spacing-xs:   0.5rem;
+$spacing-sm:   1rem;
+$spacing-md:   2rem;
+$spacing-lg:   4rem;
+$spacing-xl:   6rem;
+
+// ================================
+// BORDERS & RADIUS
+// ================================
+$radius-circle:   50%;
+$radius-rect:     2rem;
+$radius-btn:      0.5rem;
+$radius-feature:  0.75rem;
+
+// ================================
+// TRANSITIONS
+// ================================
+$transition-base:  all 0.3s ease;
