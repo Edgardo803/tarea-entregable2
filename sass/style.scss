@@ -1,46 +1,48 @@
-// sass/style.scss
+// ========== VARIABLES ==========
+$bg-primary: #0f1535;
+$bg-secondary: #141a3f;
+$color-pink: #ee2a6e;
+$color-white: #ffffff;
+$color-text: #b8bccf;
+$color-purple: #7b2ff7;
+$color-cyan: #2dd8e0;
+$color-yellow: #f9c80e;
+$color-orange: #ff6a3d;
+$color-card-pink: #ec407a;
+$font-main: 'Poppins', sans-serif;
+$transition: all 0.3s ease;
 
-// ================================
-// ABSTRACTS — siempre primero
-// ================================
-@import 'abstracts/variables';
-@import 'abstracts/functions';
-@import 'abstracts/mixins';
-@import 'abstracts/placeholders';
+// ========== MIXINS ==========
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
-// ================================
-// SETTINGS
-// ================================
-@import 'settings';
+@mixin card-style {
+    border-radius: 80px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
 
-// ================================
-// BASE
-// ================================
-@import 'base/reset';
-@import 'base/base';
-@import 'base/animations';
-@import 'base/typography';
+// ========== RESET ==========
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-// ================================
-// LAYOUT
-// ================================
-@import 'layout/body';
-@import 'layout/container';
-@import 'layout/grid';
-@import 'layout/header';
-@import 'layout/navbar';
-@import 'layout/main';
-@import 'layout/footer';
-@import 'layout/sidebar';
-@import 'layout/forms';
+body {
+    font-family: $font-main;
+    background-color: $bg-primary;
+    color: $color-white;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
 
-// ================================
-// PAGES
-// ================================
-@import 'pages/home';
-@import 'pages/pages';
-
-// ================================
-// VENDORS
-// ================================
-@import 'vendors/vendors';
+// ... (resto de los estilos en formato Sass)

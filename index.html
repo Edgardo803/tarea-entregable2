@@ -1,101 +1,109 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GathSession</title>
-    <link rel="icon" href="milogo.ico" />
-    <link rel="stylesheet" href="sass/style.css" />
-  </head>
-  <body>
-    <!-- HEADER / NAV -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GathSession - Build your best community</title>
+    <link rel="shortcut icon" href="img/milogo.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
     <header class="header">
-      <nav class="navbar">
-        <a href="#" class="navbar__logo">
-          <img src="img/GathSession.-logo.svg" alt="GathSession logo" />
-        </a>
-        <ul class="navbar__links">
-          <li><a href="#" class="navbar__link navbar__link--active">Home</a></li>
-          <li><a href="#" class="navbar__link">Features</a></li>
-          <li><a href="#" class="navbar__link">Blog</a></li>
-          <li><a href="#" class="navbar__link">Contact</a></li>
-          <li><a href="#" class="navbar__link">About Us</a></li>
-        </ul>
-      </nav>
+        <div class="header__container">
+            <a href="#" class="header__logo">
+                <img src="img/GathSession.-logo.svg" alt="GathSession Logo">
+            </a>
+            <nav class="header__nav" id="navMenu">
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#about">About Us</a></li>
+                </ul>
+            </nav>
+            <button class="header__toggle" id="menuToggle" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
     </header>
 
-    <!-- MAIN -->
-    <main>
-      <!-- HERO SECTION -->
-      <section class="hero">
+    <!-- Main -->
+    <main class="main">
+        <section class="hero">
+            <div class="hero__container">
+                <!-- Columna izquierda: texto -->
+                <div class="hero__content">
+                    <h1 class="hero__title">Build your best community starting from here.</h1>
+                    <p class="hero__description">
+                        Meet and communicate with the best people to run projects, events or other activities in a more effective and fun way.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#" class="btn btn--primary">Get Started</a>
+                        <a href="#" class="btn btn--link">Learn More <span class="arrow">→</span></a>
+                    </div>
 
-        <!-- Círculos decorativos de fondo -->
-        <img src="img/ellipse1.svg" alt="" aria-hidden="true" class="hero__ellipse hero__ellipse--1" />
-        <img src="img/ellipse2.svg" alt="" aria-hidden="true" class="hero__ellipse hero__ellipse--2" />
+                    <!-- Features boxes -->
+                    <div class="features" id="features">
+                        <div class="feature-box">
+                            <div class="feature-box__icon">
+                                <img src="img/build-icon.svg" alt="Build">
+                            </div>
+                            <div class="feature-box__text">
+                                <span>Build</span>
+                                <strong>Community</strong>
+                            </div>
+                        </div>
+                        <div class="feature-box">
+                            <div class="feature-box__icon">
+                                <img src="img/share-icon.svg" alt="Share">
+                            </div>
+                            <div class="feature-box__text">
+                                <span>Share</span>
+                                <strong>Events</strong>
+                            </div>
+                        </div>
+                        <div class="feature-box">
+                            <div class="feature-box__icon">
+                                <img src="img/get-icon.svg" alt="Get">
+                            </div>
+                            <div class="feature-box__text">
+                                <span>Get</span>
+                                <strong>Information</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-        <!-- Contenido izquierdo -->
-        <div class="hero__content">
-          <h1 class="hero__title">
-            Build your best community starting from here.
-          </h1>
-          <p class="hero__subtitle">
-            Meet and communicate with the best people to run projects, events
-            or other activities in a more effective and fun way
-          </p>
-          <div class="hero__cta">
-            <a href="#" class="btn btn--primary">Get Started</a>
-            <a href="#" class="btn btn--ghost">Learn More &rarr;</a>
-          </div>
+                <!-- Columna derecha: imágenes -->
+                <div class="hero__gallery">
+                    <img src="img/ellipse1.svg" alt="" class="ellipse ellipse--top">
+                    <img src="img/ellipse2.svg" alt="" class="ellipse ellipse--bottom">
 
-          <!-- Features bottom -->
-          <div class="hero__features">
-            <div class="hero__feature">
-              <img src="img/build-icon.svg" alt="" aria-hidden="true" class="hero__feature-icon" />
-              <span>Build<br />Community</span>
+                    <div class="gallery-item gallery-item--purple">
+                        <img src="img/image-manblack.png" alt="Person">
+                    </div>
+                    <div class="gallery-item gallery-item--cyan">
+                        <img src="img/image-wasiatica.png" alt="Person">
+                    </div>
+                    <div class="gallery-item gallery-item--yellow">
+                        <img src="img/image-wmorena.png" alt="Person">
+                    </div>
+                    <div class="gallery-item gallery-item--orange">
+                        <img src="img/image-manwhite.png" alt="Person">
+                    </div>
+                    <div class="gallery-item gallery-item--pink">
+                        <img src="img/image-wpeliroja.png" alt="Person">
+                    </div>
+                </div>
             </div>
-            <div class="hero__feature">
-              <img src="img/share-icon.svg" alt="" aria-hidden="true" class="hero__feature-icon" />
-              <span>Share<br />Events</span>
-            </div>
-            <div class="hero__feature">
-              <img src="img/get-icon.svg" alt="" aria-hidden="true" class="hero__feature-icon" />
-              <span>Get<br />Information</span>
-            </div>
-          </div>
-        </div>
-
-       <!-- Imágenes derecha -->
-
-      <div class="hero__images">
-
-  <div class="hero__img-col hero__img-col--left">
-    <div class="hero__img-card hero__img-card--rect hero__img-card--purple">
-      <img src="img/image-manblack.png" alt="Man with orange sweater" />
-    </div>
-    <div class="hero__img-card hero__img-card--rect-sm hero__img-card--pink">
-      <img src="img/image-wpeliroja.png" alt="Woman with red hair" />
-    </div>
-  </div>
-
-  <div class="hero__img-col hero__img-col--center">
-    <div class="hero__img-card hero__img-card--rect-sm hero__img-card--teal">
-      <img src="img/image-wasiatica.png" alt="Asian woman smiling" />
-    </div>
-    <div class="hero__img-card hero__img-card--rect hero__img-card--orange">
-      <img src="img/image-manwhite.png" alt="Man with orange glasses" />
-    </div>
-  </div>
-
-  <div class="hero__img-col hero__img-col--right">
-    <div class="hero__img-card hero__img-card--rect hero__img-card--yellow">
-      <img src="img/image-wmorena.png" alt="Woman with white turban" />
-    </div>
-  </div>
-
-</div>
-      </section>
+        </section>
     </main>
 
-    <script src="main.js"></script>
-  </body>
+    <script src="js/main.js"></script>
+</body>
 </html>
